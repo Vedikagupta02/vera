@@ -1,5 +1,6 @@
 import { Link } from "wouter";
 import { Twitter, Instagram, Linkedin, Heart } from "lucide-react";
+import logoPngPath from "@assets/image_1767949490600.png";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -9,8 +10,8 @@ export function Footer() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-8 mb-16">
           <div className="md:col-span-2">
-            <Link href="/" className="inline-block text-3xl font-serif font-bold text-primary mb-6">
-              Vera
+            <Link href="/" className="inline-block mb-6">
+              <img src={logoPngPath} alt="Vera Logo" className="h-10 w-auto" />
             </Link>
             <p className="text-muted-foreground max-w-md leading-relaxed mb-8">
               Empowering you to make safer, smarter skincare decisions through advanced AI analysis and dermatological data.

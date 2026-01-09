@@ -20,6 +20,7 @@ import { WaitlistForm } from "@/components/WaitlistForm";
 import { FeatureCard } from "@/components/FeatureCard";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Footer } from "@/components/Footer";
+import logoPngPath from "@assets/image_1767949490600.png";
 
 // Example images from unsplash with descriptive comments
 // Abstract science/medical background
@@ -43,8 +44,8 @@ export default function Home() {
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-border/40">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-          <Link href="/" className="text-2xl md:text-3xl font-serif font-bold text-primary cursor-pointer">
-            Vera
+          <Link href="/" className="flex items-center gap-2 cursor-pointer">
+            <img src={logoPngPath} alt="Vera Logo" className="h-12 w-auto" />
           </Link>
           
           <div className="hidden md:flex items-center gap-8">
