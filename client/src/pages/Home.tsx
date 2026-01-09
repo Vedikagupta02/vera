@@ -107,7 +107,6 @@ export default function Home() {
               </div>
 
               <div className="flex flex-wrap justify-center gap-x-8 gap-y-4 text-sm font-medium text-muted-foreground/80">
-                <span className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-primary" /> Dermatologist Verified Data</span>
                 <span className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-primary" /> Privacy First</span>
                 <span className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-primary" /> Climate Aware</span>
               </div>
@@ -318,46 +317,6 @@ export default function Home() {
               title="Routine Builder"
               description="Ensure your entire regimen plays nicely together without cancelling out actives."
             />
-          </div>
-        </div>
-      </section>
-
-      {/* Trust / Privacy */}
-      <section className="py-20 bg-primary text-white">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div>
-              <h2 className="text-3xl md:text-4xl font-serif font-medium mb-6 text-white">
-                Your skin data stays yours.
-              </h2>
-              <p className="text-primary-foreground/80 text-lg leading-relaxed mb-8">
-                We are a health-first company, not an ad network. We don't sell your biometric data or skincare concerns to third parties. Vera is designed to be your private dermatological assistant.
-              </p>
-              <div className="grid grid-cols-2 gap-6">
-                <div>
-                  <h3 className="text-2xl font-bold mb-1">100%</h3>
-                  <p className="text-sm text-primary-foreground/60">Private Analysis</p>
-                </div>
-                <div>
-                  <h3 className="text-2xl font-bold mb-1">No Ads</h3>
-                  <p className="text-sm text-primary-foreground/60">Unbiased Results</p>
-                </div>
-              </div>
-            </div>
-            <div className="bg-white/10 p-8 rounded-3xl backdrop-blur-sm border border-white/10">
-              <blockquote className="text-xl italic font-serif leading-relaxed mb-6">
-                "Finally, an app that tells me if a serum will break me out before I spend $80 on it. The climate feature is a game changer for my travel routine."
-              </blockquote>
-              <div className="flex items-center gap-4">
-                <div className="h-12 w-12 rounded-full bg-white/20 flex items-center justify-center text-lg font-bold">
-                  S
-                </div>
-                <div>
-                  <div className="font-bold">Sarah Jenkins</div>
-                  <div className="text-sm text-primary-foreground/60">Beta User • Sensitive Skin</div>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </section>

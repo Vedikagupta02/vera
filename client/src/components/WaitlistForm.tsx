@@ -41,7 +41,7 @@ export function WaitlistForm({ variant = "default" }: { variant?: "default" | "h
   };
 
   return (
-    <form onSubmit={form.handleSubmit(onSubmit)} className={`flex flex-col sm:flex-row gap-3 ${variant === "hero" ? "w-full max-w-lg" : "w-full max-w-md mx-auto"}`}>
+    <form onSubmit={form.handleSubmit(onSubmit)} className="flex flex-col sm:flex-row gap-3 w-full max-w-lg mx-auto">
       <div className="flex-grow relative">
         <Input
           {...form.register("email")}

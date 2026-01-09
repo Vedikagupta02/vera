@@ -16,9 +16,8 @@ export function Footer() {
               Empowering you to make safer, smarter skincare decisions through advanced AI analysis and dermatological data.
             </p>
             <div className="flex gap-4">
-              <SocialIcon icon={<Twitter className="w-5 h-5" />} href="#" label="Twitter" />
-              <SocialIcon icon={<Instagram className="w-5 h-5" />} href="#" label="Instagram" />
-              <SocialIcon icon={<Linkedin className="w-5 h-5" />} href="#" label="LinkedIn" />
+              <SocialIcon icon={<Instagram className="w-5 h-5" />} href="https://instagram.com/vera" label="Instagram" />
+              <SocialIcon icon={<Linkedin className="w-5 h-5" />} href="https://linkedin.com/company/vera" label="LinkedIn" />
             </div>
           </div>
 
